@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Livestock Marketing System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F5F5DC; /* Beige background for a natural feel */
+            color: #333; /* Dark grey text for readability */
+        }
+        header {
+            background-color: #8B4513; /* SaddleBrown for a rustic look */
+            color: #FFF; /* White text */
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 10px;
+        }
+        nav ul li a {
+            color: #FFF; /* White links */
+            text-decoration: none;
+        }
+        nav ul li a:hover {
+            text-decoration: underline; /* Underline links on hover */
+        }
+        section {
+            margin: 20px;
+            padding: 20px;
+            background-color: #FFF; /* White background for content */
+            border: 1px solid #DDD; /* Light grey border */
+        }
+        h2 {
+            color: #556B2F; /* Dark Olive Green for headings */
+        }
+        form {
+            margin-top: 20px;
+        }
+        label {
+            color: #8B4513; /* SaddleBrown for labels */
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 10px 0;
+            border: 1px solid #CCC; /* Light grey border */
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            background-color: #a05ebd; /* Dark Olive Green button */
+            color: #FFF; /* White text */
+            border: none;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #6B8E23; /* OliveDrab on hover */
+        }
+        footer {
+            background-color: #8B4513; /* Same as header */
+            color: #FFF; /* White text */
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+<header>
+    <h1 data-i18n="register">Register</h1>
+    <nav>
+        <ul>
+            <li><a href="Home.html" data-i18n="home">Home</a></li>
+            <li><a href="about.html" data-i18n="about">About Us</a></li>
+            <li><a href="listings.html" data-i18n="listings">Livestock Listings</a></li>
+            <li><a href="auction.html" data-i18n="auctions">Auctions</a></li>
+            <li><a href="contact.html" data-i18n="contact">Contact Us</a></li>
+            <li><a href="login.html" data-i18n="login_register">Login/Register</a></li>
+        </ul>
+    </nav>
+    <select id="language-select" onchange="switchLanguage(this.value)">
+        <option value="en">English</option>
+        <option value="af">Afrikaans</option>
+    </select>
+</header>
+<section>
+    <h2 data-i18n="register">Register</h2>
+    <form action="register.php" method="post">
+        <label for="username" data-i18n="username">Username:</label>
+        <input type="text" id="username" name="username" required><br>
+        <label for="password" data-i18n="password">Password:</label>
+        <input type="password" id="password" name="password" required><br>
+        <label for="email" data-i18n="email">Email:</label>
+        <input type="email" id="email" name="email" required><br>
+        <input type="submit" value="Register" data-i18n="register">
+    </form>
+</section>
+<footer>
+    <p data-i18n="footer">&copy; 2024 Livestock Marketing System</p>
+</footer>
+<script>
+    const translations = {
+        en: {
+            register: "Register",
+            home: "Home",
+            about: "About Us",
+            listings: "Livestock Listings",
+            auctions: "Auctions",
+            contact: "Contact Us",
+            login_register: "Login/Register",
+            username: "Username:",
+            password: "Password:",
+            email: "Email:",
+            footer: "© 2025 Livestock Marketing System",
+        },
+        af: {
+            register: "Registreer",
+            home: "Tuisblad",
+            about: "Oor Ons",
+            listings: "Veelys",
+            auctions: "Veilings",
+            contact: "Kontak Ons",
+            login_register: "Meld Aan/Register",
+            username: "Gebruikersnaam:",
+            password: "Wagwoord:",
+            email: "E-pos:",
+            footer: "© 2025 Veemarkstelsel",
+        }
+    };
+
+    function switchLanguage(lang) {
+        const elements = document.querySelectorAll("[data-i18n]");
+        elements.forEach(el => {
+            const key = el.dataset.i18n;
+            if (translations[lang][key]) {
+                el.innerText = translations[lang][key];
+            }
+        });
+    }
+</script>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const defaultLanguage = "en"; // or "af"
+        document.getElementById("language-select").value = defaultLanguage;
+        switchLanguage(defaultLanguage);
+    });
+</script>

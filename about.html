@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about the Farm Produce & Livestock Tracker — a platform empowering farmers to manage, track, and market both crops and animals.">
+    <title>About Us - Farm Produce & Livestock Tracker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('images/Background.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            background-color: #F4EFE0;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #704214;
+            color: #FFF;
+            padding: 15px 0;
+            text-align: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8em;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #FFF;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: green;
+        }
+
+        section {
+            margin: 130px auto 20px;
+            padding: 25px;
+            max-width: 900px;
+            background-color: #FFF;
+            border: 1px solid #DDD;
+            border-radius: 8px;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            color: #556B2F;
+            font-size: 1.6em;
+            margin-top: 0;
+            text-transform: uppercase;
+        }
+
+        section p, section ul {
+            line-height: 1.6;
+            color: #444;
+            margin-bottom: 15px;
+        }
+
+        section ul li {
+            margin: 8px 0;
+            padding-left: 15px;
+            list-style-type: square;
+            color: #333;
+        }
+
+        footer {
+            background-color: #704214;
+            color: #FFF;
+            text-align: center;
+            padding: 15px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            font-size: 0.9em;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .gallery img {
+            width: calc(33% - 20px);
+            border-radius: 8px;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>About Us</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="crops.html">Crops</a></li>
+                <li><a href="livestock.html">Livestock</a></li>
+                <li><a href="sales.html">Sales</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login/Register</a></li>
+                <li>
+                    <select id="language-select" onchange="changeLanguage(this.value)">
+                        <option value="en">English</option>
+                        <option value="af">Afrikaans</option>
+                    </select>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2 id="about-heading">About Us</h2>
+
+        <h2 id="who-we-are-heading">Who We Are</h2>
+        <p id="who-we-are-text">
+            Welcome to the <strong>Farm Produce & Livestock Tracker</strong> — where technology meets agriculture. 
+            Our platform empowers farmers to efficiently list, manage, and trade both crops and livestock. 
+            Whether you grow maize, mahangu, or raise cattle and goats, our goal is to connect you directly 
+            with buyers and other farmers through a simple, reliable, and transparent system.
+        </p>
+
+        <h2 id="mission-heading">Our Mission</h2>
+        <p id="mission-description">
+            We aim to bridge the gap between traditional farming and modern technology by offering 
+            digital tools that help farmers monitor inventory, record sales, and access new markets. 
+            Our mission is to promote sustainability, fair trade, and economic growth within the agricultural community.
+        </p>
+
+        <h2 id="what-we-offer-heading">What We Offer</h2>
+        <ul>
+            <li id="listings-text">Detailed Listings: Manage and track all your crops and livestock in one place.</li>
+            <li id="auctions-text">Smart Auctions: Join fair and transparent bidding events for your produce and animals.</li>
+            <li id="messaging-text">Direct Connections: Communicate easily with buyers, sellers, and fellow farmers.</li>
+            <li id="analytics-text">Sales Insights: View performance reports and projections to grow your agribusiness.</li>
+        </ul>
+
+        <div class="gallery">
+            <img src="images/farm1.jpg" alt="Farm fields">
+            <img src="images/livestock1.jpg" alt="Livestock">
+            <img src="images/crops1.jpg" alt="Crop harvest">
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Farm Produce & Livestock Tracker | Empowering Farmers Across Namibia</p>
+    </footer>
+
+    <script>
+        const content = {
+            en: {
+                aboutHeading: "About Us",
+                whoWeAreHeading: "Who We Are",
+                whoWeAreText: "Welcome to the Farm Produce & Livestock Tracker — where technology meets agriculture. Our platform empowers farmers to efficiently list, manage, and trade both crops and livestock. Whether you grow maize, mahangu, or raise cattle and goats, our goal is to connect you directly with buyers and other farmers through a simple, reliable, and transparent system.",
+                missionHeading: "Our Mission",
+                missionDescription: "We aim to bridge the gap between traditional farming and modern technology by offering digital tools that help farmers monitor inventory, record sales, and access new markets. Our mission is to promote sustainability, fair trade, and economic growth within the agricultural community.",
+                whatWeOfferHeading: "What We Offer",
+                listingsText: "Detailed Listings: Manage and track all your crops and livestock in one place.",
+                auctionsText: "Smart Auctions: Join fair and transparent bidding events for your produce and animals.",
+                messagingText: "Direct Connections: Communicate easily with buyers, sellers, and fellow farmers.",
+                analyticsText: "Sales Insights: View performance reports and projections to grow your agribusiness."
+            },
+            af: {
+                aboutHeading: "Oor Ons",
+                whoWeAreHeading: "Wie Ons Is",
+                whoWeAreText: "Welkom by die Farm Produce & Livestock Tracker — waar tegnologie en landbou ontmoet. Ons platform stel boere in staat om hul gewasse en lewendehawe doeltreffend te bestuur en te verhandel. Of jy nou mielies, mahangu verbou of beeste en bokke aanhou, ons help jou om direk met kopers en ander boere te verbind deur 'n eenvoudige en betroubare stelsel.",
+                missionHeading: "Ons Missie",
+                missionDescription: "Ons doel is om die gaping tussen tradisionele boerdery en moderne tegnologie te oorbrug deur digitale gereedskap te bied wat boere help om voorraad te monitor, verkope aan te teken en nuwe markte te bereik. Ons missie is om volhoubaarheid, billike handel en ekonomiese groei binne die landbousektor te bevorder.",
+                whatWeOfferHeading: "Wat Ons Bied",
+                listingsText: "Gedetailleerde Lys: Bestuur en monitor al jou gewasse en diere op een plek.",
+                auctionsText: "Slim Veilings: Neem deel aan regverdige en deursigtige bodgeleenthede vir jou produkte en diere.",
+                messagingText: "Direkte Verbindinge: Kommunikeer maklik met kopers, verkopers en ander boere.",
+                analyticsText: "Verkoopsinsigte: Kyk na prestasieverslae en projeksies om jou boerdery te laat groei."
+            }
+        };
+
+        function changeLanguage(language) {
+            document.getElementById("about-heading").textContent = content[language].aboutHeading;
+            document.getElementById("who-we-are-heading").textContent = content[language].whoWeAreHeading;
+            document.getElementById("who-we-are-text").textContent = content[language].whoWeAreText;
+            document.getElementById("mission-heading").textContent = content[language].missionHeading;
+            document.getElementById("mission-description").textContent = content[language].missionDescription;
+            document.getElementById("what-we-offer-heading").textContent = content[language].whatWeOfferHeading;
+            document.getElementById("listings-text").textContent = content[language].listingsText;
+            document.getElementById("auctions-text").textContent = content[language].auctionsText;
+            document.getElementById("messaging-text").textContent = content[language].messagingText;
+            document.getElementById("analytics-text").textContent = content[language].analyticsText;
+        }
+    </script>
+</body>
+</html>

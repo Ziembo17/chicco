@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm Produce & Livestock Tracker - Crops</title>
+    <style>
+        /* Global Styles */
+        body {
+            background-image: url(bg1.jpeg);
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-attachment: fixed;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        #logo {
+            height: 80px;
+            margin-bottom: 10px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color:  #704214;
+            color: #FFF;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        /* Navigation Styles */
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 10px 0;
+            text-align: center;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease-in-out;
+        }
+
+        nav ul li a:hover {
+            color: green;
+        }
+
+        /* Section Styles */
+        section {
+            background-color: rgba(244, 239, 224, 0.95);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 800px;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        section h2 {
+            color:  #704214;
+            border-bottom: 2px solid  #704214;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        section form input, section form select, section form button {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        section form button {
+            background-color: #FFD700;
+            color: #704214;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        section form button:hover {
+            background-color: #FFF;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #704214;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #704214;
+            color: white;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #704214;
+            color: #FFF;
+            text-align: center;
+            padding: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="images/logo.jpg" width="100" alt="Farm Tracker Logo" id="logo">
+        <h1>Manage Your Crops</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="crops.html">Crops</a></li>
+                <li><a href="livestock.html">Livestock</a></li>
+                <li><a href="sales.html">Sales</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Add New Crop</h2>
+        <form id="crop-form">
+            <input type="text" id="crop-name" placeholder="Crop Name (e.g., Maize)" required>
+            <input type="number" id="crop-quantity" placeholder="Quantity (kg)" required>
+            <input type="date" id="harvest-date" required>
+            <button type="button" onclick="addCrop()">Add Crop</button>
+        </form>
+
+        <h2>Crop List</h2>
+        <table id="crop-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Quantity (kg)</th>
+                    <th>Harvest Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Crops will appear here -->
+            </tbody>
+        </table>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Farm Produce & Livestock Tracker | All rights reserved</p>
+    </footer>
+
+    <script>
+        function addCrop() {
+            const name = document.getElementById('crop-name').value;
+            const quantity = document.getElementById('crop-quantity').value;
+            const date = document.getElementById('harvest-date').value;
+
+            if (!name || !quantity || !date) return;
+
+            const table = document.getElementById('crop-table').getElementsByTagName('tbody')[0];
+            const newRow = table.insertRow();
+
+            newRow.insertCell(0).textContent = name;
+            newRow.insertCell(1).textContent = quantity;
+            newRow.insertCell(2).textContent = date;
+
+            document.getElementById('crop-form').reset();
+        }
+    </script>
+</body>
+</html>

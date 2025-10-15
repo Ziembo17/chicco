@@ -1,0 +1,244 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F5DC; /* Beige background for a natural feel */
+    color: #333; /* Dark grey text for readability */
+}
+
+header {
+    background-color: #704214; /* SaddleBrown for a rustic look */
+    color: #FFF; /* White text */
+    padding: 10px 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: #FFF; /* White links */
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    text-decoration: underline; /* Underline links on hover */
+}
+
+section {
+    margin: 20px;
+    padding: 20px;
+    background-color: black; /* White background for content */
+    border: 1px solid #DDD; /* Light grey border */
+}
+
+h2 {
+    color: #556B2F; /* Dark Olive Green for headings */
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+ul li a {
+    color: #704214; /* SaddleBrown links */
+    text-decoration: none;
+}
+
+ul li a:hover {
+    text-decoration: underline;
+}
+
+.listing {
+    margin-bottom: 20px;
+    padding: 70px;
+    background-color: #FAF0E6; /* Linen background for listings */
+    border: 1px solid #CCC; /* Light grey border */
+    position: relative;
+}
+
+.listing img {
+    max-width: 100%;
+    height: auto;
+}
+
+footer {
+    background-color: #704214; /* Same as header */
+    color: #FFF; /* White text */
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 14px;
+    text-align: center;
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+    background-color: #704214;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #704214; /* Darker brown on hover */
+}
+
+/* Countdown Timer */
+.countdown {
+    font-size: 16px;
+    font-weight: bold;
+    color: #FF0000; /* Red for urgency */
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+/* Hide sections by default */
+.listing {
+    display: none;
+}
+
+/* Initially show all listings */
+.cattle, .sheep, .goat {
+    display: block;
+}
+
+/* Livestock Filter Bar */
+.filter-bar {
+    margin: 20px 0;
+    padding: 10px;
+    background-color: #EEE;
+    text-align: center;
+}
+
+.filter-bar a {
+    margin: 0 15px;
+    padding: 10px 15px;
+    background-color:#704214;
+    color: #FFF;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.filter-bar a:hover {
+    background-color: #704214;
+}
+/* Bid Form Styling */
+.bid-form {
+    margin-top: 10px;
+  }
+  
+  .bid-form input {
+    padding: 5px;
+    margin-right: 5px;
+    width: 120px; /* Adjust width as needed */
+  }
+  
+  .bid-form button {
+    padding: 6px 10px;
+  }
+
+  .listing {
+    background-color: #f9f9f9;  /* Light gray background */
+    border: 1px solid #ddd;     /* Light border */
+    border-radius: 8px;         /* Rounded corners */
+    padding: 20px;
+    max-width: 1000px;           /* Limit width */
+    margin: 20px auto;          /* Center the listing */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  /* Soft shadow */
+}
+
+.listing h3 {
+    font-size: 1.5em;
+    color: #2c3e50;            /* Dark blue for title */
+    margin-bottom: 10px;
+}
+
+.listing p {
+    font-size: 1em;
+    color: #7f8c8d;            /* Grey for description text */
+    margin-bottom: 15px;
+}
+
+
+
+/* Button Styling */
+button {
+    background-color: #3498db;  /* Blue background */
+    color: white;               /* White text */
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #2980b9;  /* Darker blue on hover */
+}
+
+/* Countdown Timer Styling */
+.countdown {
+    font-size: 1.2em;
+    color: #e74c3c;            /* Red color for the countdown */
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Bid Form Styling */
+form {
+    background-color: #ecf0f1;  /* Light gray background */
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+label {
+    font-size: 1.1em;
+    margin-right: 10px;
+    color: #2c3e50;
+}
+
+input[type="number"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+button[type="submit"] {
+    width: 100%;                /* Full width for submit button */
+    padding: 12px;
+    background-color: #27ae60;  /* Green color for the submit button */
+    font-size: 1.1em;
+}
+
+button[type="submit"]:hover {
+    background-color: #2ecc71;  /* Lighter green on hover */
+}
+
+/* Bid Feedback Styling */
+#bidFeedback0 {
+    margin-top: 10px;
+    font-size: 1.1em;
+    color: #f39c12; 
+}

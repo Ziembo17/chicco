@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm Produce & Livestock Tracker - Home</title>
+    <style>
+        /* Global Styles */
+        body {
+            background-image: url(bg1.jpeg);
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-attachment: fixed;
+            background-size: cover;
+
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        #logo {
+            height: 80px;
+            margin-bottom: 10px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color:  #704214;
+            color: #FFF;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        /* Navigation Styles */
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 10px 0;
+            text-align: center;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease-in-out;
+        }
+
+        nav ul li a:hover {
+            color: green;
+        }
+
+        /* Section Styles */
+        section {
+            background-color: rgba(244, 239, 224, 0.95);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 800px;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        section h2 {
+            color:  #704214;
+            border-bottom: 2px solid  #704214;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        section ul {
+            padding-left: 20px;
+            list-style-type: square;
+        }
+
+        section img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            height: auto;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #704214;
+            color: #FFF;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9em;
+        }
+
+        /* Language Button */
+        #language-btn {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background-color: #FFD700;
+            color:  #704214;
+            font-size: 1em;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        #language-btn:hover {
+            background-color: #FFF;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="images/logo.jpg" width="100" alt="Farm Tracker Logo" id="logo">
+        <h1 id="main-heading">Welcome to the Farm Produce & Livestock Tracker</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="crops.html">Crops</a></li>
+                <li><a href="livestock.html">Livestock</a></li>
+                <li><a href="sales.html">Sales</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2 id="section-heading">Manage Your Farm Effectively</h2>
+        <p id="section-description">
+            Our platform allows farmers to record and track both crop yields and livestock numbers. 
+            Monitor your harvests, livestock, and sales projections all in one place, connecting directly with potential buyers.
+        </p>
+        <p><strong>Features:</strong></p>
+        <ul>
+            <li id="feature-1">Record and monitor crop details easily.</li>
+            <li id="feature-2">Track livestock counts and growth.</li>
+            <li id="feature-3">Calculate harvest totals and sales projections.</li>
+            <li id="feature-4">Connect directly with buyers and manage transactions.</li>
+        </ul>
+        <img src="images/bg1.jpeg" alt="Farm overview image">
+        <button id="language-btn" onclick="toggleLanguage()">Switch to Afrikaans</button>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Farm Produce & Livestock Tracker | All rights reserved</p>
+    </footer>
+
+    <script>
+        const content = {
+            en: {
+                mainHeading: "Welcome to the Farm Produce & Livestock Tracker",
+                sectionHeading: "Manage Your Farm Effectively",
+                sectionDescription: "Our platform allows farmers to record and track both crop yields and livestock numbers. Monitor your harvests, livestock, and sales projections all in one place, connecting directly with potential buyers.",
+                features: [
+                    "Record and monitor crop details easily.",
+                    "Track livestock counts and growth.",
+                    "Calculate harvest totals and sales projections.",
+                    "Connect directly with buyers and manage transactions."
+                ]
+            },
+            af: {
+                mainHeading: "Welkom by die Plaasprodukte- en Lewendehawe Volgstelsel",
+                sectionHeading: "Bestuur jou plaas effektief",
+                sectionDescription: "Ons platform stel boere in staat om beide oesopbrengste en lewendehawe-nommers op te neem en op te spoor. Monitor jou oeste, lewendehawe en verkoopsvoorspellings alles op een plek en skakel direk met potensiële kopers.",
+                features: [
+                    "Neem en monitor oesbesonderhede maklik op.",
+                    "Volg lewendehawe-nommers en groei.",
+                    "Bereken totale oeste en verkoopsvoorspellings.",
+                    "Skakel direk met kopers en bestuur transaksies."
+                ]
+            }
+        };
+
+        let currentLanguage = "en";
+
+        function toggleLanguage() {
+            currentLanguage = currentLanguage === "en" ? "af" : "en";
+
+            document.getElementById("main-heading").textContent = content[currentLanguage].mainHeading;
+            document.getElementById("section-heading").textContent = content[currentLanguage].sectionHeading;
+            document.getElementById("section-description").textContent = content[currentLanguage].sectionDescription;
+
+            const features = content[currentLanguage].features;
+            document.getElementById("feature-1").textContent = features[0];
+            document.getElementById("feature-2").textContent = features[1];
+            document.getElementById("feature-3").textContent = features[2];
+            document.getElementById("feature-4").textContent = features[3];
+
+            const btn = document.getElementById("language-btn");
+            btn.textContent = currentLanguage === "en" ? "Switch to Afrikaans" : "Skakel na Engels";
+        }
+    </script>
+</body>
+</html>

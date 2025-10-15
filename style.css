@@ -1,0 +1,395 @@
+/* Home page Css */
+
+     /* Global Styles */
+     body {
+        background-image: url(bg1.jpeg);
+        background-repeat: no-repeat;
+        background-position: center center; /* Ensures the image is centered */
+        background-attachment: fixed;
+        background-size: cover;
+    
+        font-family: Arial, sans-serif;
+        color: #333; /* Dark grey text for readability */
+    }
+    
+            /* Header Styles */
+            header {
+                background-color:#704214; /* SaddleBrown */
+                color: #FFF;
+                padding: 20px 0;
+                text-align: center;
+                box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            }
+    
+            header h1 {
+                margin: 0;
+                font-size: 2.5em;
+            }
+    
+            /* Navigation Styles */
+            nav ul {
+                list-style-type: none;
+                padding: 0;
+                margin: 10px 0;
+                text-align: center;
+            }
+    
+            nav ul li {
+                display: inline-block;
+                margin: 0 15px;
+            }
+    
+            nav ul li a {
+                color: white; /* Gold links */
+                text-decoration: none;
+                font-weight: bold;
+                transition: color 0.3s ease-in-out;
+            }
+    
+            nav ul li a:hover {
+                color: green; /* White on hover */
+            }
+    
+            /* Section Styles */
+            section {
+                background-color: rgba(244, 239, 224, 0.95); /* Transparent beige */
+                border-radius: 10px;
+                padding: 20px;
+                margin: 20px auto;
+                max-width: 800px;
+                box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+            }
+    
+            section h2 {
+                color: #704214; /* SaddleBrown headings */
+                border-bottom: 2px solid #704214;
+                padding-bottom: 5px;
+                margin-bottom: 15px;
+            }
+    
+            section ul {
+                padding-left: 20px;
+                list-style-type: square;
+            }
+    
+            section img {
+                display: block;
+                margin: 20px auto;
+                border-radius: 10px;
+                box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+                width: 100%;
+                height: auto;
+            }
+    
+            /* Footer Styles */
+            footer {
+                background-color: #704214;
+                color: #FFF;
+                text-align: center;
+                padding: 15px 0;
+            }
+    
+            footer p {
+                margin: 0;
+                font-size: 0.9em;
+            }
+    
+            /* Language Button */
+            #language-btn {
+                display: block;
+                margin: 20px auto;
+                padding: 10px 20px;
+                background-color: #FFD700;
+                color: #704214;
+                font-size: 1em;
+                font-weight: bold;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+            }
+    
+            #language-btn:hover {
+                background-color: #FFF;
+            }
+
+/* about us CSS */
+
+  /* Global Styles */
+  body {
+    font-family: Arial, sans-serif;
+    background-image: url('images/Background.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-color: #F4EFE0; /* Light beige fallback */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styles */
+header {
+    background-color: #704214; /* Deep brown for a rich, rustic tone */
+    color: #FFF;
+    padding: 15px 0;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+/* Navigation Styles */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #FFF;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color:green; /* Golden color on hover */
+}
+
+/* Section Styles */
+section {
+    margin: 130px auto 20px; /* Offset for the fixed header */
+    padding: 25px;
+    max-width: 800px;
+    background-color: #FFF;
+    border: 1px solid #DDD;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #556B2F; /* Dark Olive Green for headings */
+    font-size: 1.5em;
+    margin-top: 0;
+    text-transform: uppercase;
+}
+
+section p, section ul {
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+section ul li {
+    margin: 8px 0;
+    padding-left: 15px;
+    list-style-type: square;
+    color: #333;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #704214;
+    color: #FFF;
+    text-align: center;
+    padding: 15px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    font-size: 0.9em;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* Testimonials Section */
+.testimonials {
+    background-color: #F4EFE0;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+.testimonial {
+    margin-bottom: 20px;
+}
+.testimonial p {
+    font-style: italic;
+}
+.testimonial cite {
+    display: block;
+    text-align: right;
+    font-weight: bold;
+    color: #556B2F;
+}
+
+/* Image Gallery */
+.gallery {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+.gallery img {
+    width: calc(33% - 20px);
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Login Css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F5DC; /* Beige background for a natural feel */
+    color: #333; /* Dark grey text for readability */
+}
+header {
+    background-color:  #704214; /* SaddleBrown for a rustic look */
+    color: #FFF; /* White text */
+    padding: 10px 0;
+    text-align: center;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+nav ul li a {
+    color: #FFF; /* White links */
+    text-decoration: none;
+}
+nav ul li a:hover {
+    text-decoration: underline; /* Underline links on hover */
+}
+
+
+section {
+    margin: 20px;
+    padding: 20px;
+    background-color: #FFF; /* White background for content */
+    border: 1px solid #DDD; /* Light grey border */
+}
+h2 {
+    color: #556B2F; /* Dark Olive Green for headings */
+}
+form {
+    margin-top: 20px;
+}
+label {
+    color:  #704214; /* SaddleBrown for labels */
+}
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 10px 0;
+    border: 1px solid #CCC; /* Light grey border */
+    box-sizing: border-box;
+}
+input[type="submit"] {
+    background-color: #556B2F; /* Dark Olive Green button */
+    color: #FFF; /* White text */
+    border: none;
+    cursor: pointer;
+}
+input[type="submit"]:hover {
+    background-color: #6B8E23; /* OliveDrab on hover */
+}
+footer {
+    background-color: #704214; /* Same as header */
+    color: #FFF; /* White text */
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Register Css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F5DC; /* Beige background for a natural feel */
+    color: #333; /* Dark grey text for readability */
+}
+header {
+    background-color: #8B4513; /* SaddleBrown for a rustic look */
+    color: #FFF; /* White text */
+    padding: 10px 0;
+    text-align: center;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+nav ul li a {
+    color: #FFF; /* White links */
+    text-decoration: none;
+}
+nav ul li a:hover {
+    text-decoration: underline; /* Underline links on hover */
+}
+section {
+    margin: 20px;
+    padding: 20px;
+    background-color: #FFF; /* White background for content */
+    border: 1px solid #DDD; /* Light grey border */
+}
+h2 {
+    color: #556B2F; /* Dark Olive Green for headings */
+}
+form {
+    margin-top: 20px;
+}
+label {
+    color: #8B4513; /* SaddleBrown for labels */
+}
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 10px 0;
+    border: 1px solid #CCC; /* Light grey border */
+    box-sizing: border-box;
+}
+input[type="submit"] {
+    background-color: #556B2F; /* Dark Olive Green button */
+    color: #FFF; /* White text */
+    border: none;
+    cursor: pointer;
+}
+input[type="submit"]:hover {
+    background-color: #6B8E23; /* OliveDrab on hover */
+}
+footer {
+    background-color: #8B4513; /* Same as header */
+    color: #FFF; /* White text */
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
